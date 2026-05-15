@@ -1,0 +1,95 @@
+{
+  "project_name": "Auto Peças Honda",
+  "theme": "dark",
+  "archetype": "Archetype 2: Performance Pro (Premium Automotive)",
+  "colors": {
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_glass": "rgba(0, 0, 0, 0.6)",
+    "border": "#27272A",
+    "border_glass": "rgba(255, 255, 255, 0.1)",
+    "primary": "#E4002B",
+    "primary_hover": "#C80025",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "success": "#22C55E",
+    "warning": "#F59E0B",
+    "danger": "#E4002B"
+  },
+  "typography": {
+    "font_family_heading": "'Outfit', sans-serif",
+    "font_family_body": "'Manrope', sans-serif",
+    "heading_strategy": "Tight tracking, geometric. Do not use generic Inter. Use light or bold weights for contrast tension.",
+    "scales": {
+      "h1": "text-4xl sm:text-5xl tracking-tighter font-semibold",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-medium",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "body": "text-base leading-relaxed text-zinc-300",
+      "small": "text-sm tracking-wide text-zinc-400 uppercase font-medium"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "p-6 to p-12 (Generous spacing inside containers). Container borders must have internal padding.",
+    "grid_strategy": "MODE B: The Control Room (Dashboard). grid-cols-1 md:grid-cols-3 lg:grid-cols-4. gap-6. Every pixel utilized.",
+    "sidebar": "Fixed width 260px or 280px, border-r border-white/10, bg-[#050505]."
+  },
+  "surfaces_and_effects": {
+    "cards": "Flat bg-[#121212], border border-white/10, rounded-xl. Hover state: subtle -translate-y-1, border-red-500/30 transition-all.",
+    "glassmorphism": "Used for sticky headers and modal overlays: backdrop-blur-xl bg-black/60 border border-white/10.",
+    "shadows": "Ambient drop shadows only on active/primary elements (e.g., drop-shadow-[0_0_15px_rgba(228,0,43,0.3)] for primary buttons). Avoid muddy gray shadows."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#E4002B] text-white rounded-lg px-6 py-3 font-medium hover:bg-[#C80025] transition-colors shadow-[0_0_10px_rgba(228,0,43,0.2)] hover:shadow-[0_0_20px_rgba(228,0,43,0.4)]",
+      "secondary": "bg-transparent border border-white/20 text-white hover:bg-white/5",
+      "whatsapp": "bg-[#25D366] text-white hover:bg-[#20bd5a]"
+    },
+    "inputs": "bg-[#0A0A0A] border border-white/20 rounded-lg text-white placeholder-zinc-500 focus:border-[#E4002B] focus:ring-1 focus:ring-[#E4002B] px-4 py-2",
+    "tables": "Shadcn-based tables. border-b border-white/10. Hover row: bg-white/5. Text left-aligned for data clarity.",
+    "badges": "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider. Active/Confirmado: bg-green-500/10 text-green-500. Expirado/Cancelado: bg-red-500/10 text-red-500. Pendente: bg-yellow-500/10 text-yellow-500."
+  },
+  "pages": {
+    "login": "Split screen layout. Left: dark glassmorphic login form with branding. Right: full-height image of dark Honda motorcycle.",
+    "subscription_expired": "Cinematic blocker screen. Dark background with subtle red radial gradient. Centered crystal glass card with Pix key (92 99516-2483), large 'R$30/mês' typography, expiration date, 'Já realizei o pagamento' button, and a WhatsApp button.",
+    "dashboard_admin": "Bento grid layout. Top row: 4 summary metrics (Sales, Monthly Revenue, Stock Products, Today's Appointments). Middle row: Recharts Line/Bar chart for revenue and active/expired clients. Bottom row: Low stock alerts list.",
+    "sales_control": "Data-heavy table list. Action bar on top with 'New Sale' prominent red button. Columns: Client, Value, Date, Payment Method (Pix/Cash/Credit/Debit).",
+    "appointments_agenda": "Weekly calendar UI structure. Time slots on Y-axis, Days on X-axis. Cards for each appointment showing client name, motorcycle model, and service type. Use status badges.",
+    "footer": "Simple footer inside main layout: 'Sistema desenvolvido para facilitar seu negócio' / 'Desenvolvido por Mateus Oliveira'."
+  },
+  "media": {
+    "login_background": {
+      "url": "https://images.unsplash.com/photo-1653058489330-b6ede759022e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwzfHxob25kYSUyMG1vdG9yY3ljbGUlMjBzdHVkaW8lMjBzaG90JTIwZGFya3xlbnwwfHx8fDE3Nzg3MjAyODZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark Honda motorcycles parked (use for login right side, full height/cover)"
+    },
+    "expired_screen_texture": {
+      "url": "https://images.unsplash.com/photo-1643142314913-0cf633d9bbb5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjYXIlMjBkZWFsZXJzaGlwJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc4NzIwMjg2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Red car in modern dealership, use heavily darkened with black overlay (bg-black/80) as background for expired screen"
+    },
+    "ui_texture_optional": {
+      "url": "https://images.unsplash.com/photo-1611769828049-4e3481716dfd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwyfHxob25kYSUyMG1vdG9yY3ljbGUlMjBzdHVkaW8lMjBzaG90JTIwZGFya3xlbnwwfHx8fDE3Nzg3MjAyODZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Motorcycle engine macro texture. Can be used with 5% opacity for sidebar or dashboard background to add premium mechanical feel"
+    }
+  },
+  "animations": {
+    "interactions": "All interactive elements MUST have hover states (e.g., hover:-translate-y-1, hover:brightness-110). Focus states must have high contrast rings.",
+    "page_load": "Use Framer Motion for staggered fade-in on dashboard bento grid items (duration 0.4s, stagger 0.1s).",
+    "charts": "Recharts active dot pulse, smooth tooltip fade."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "style": "Minimalist, 1.5 stroke width, consistent sizing (w-5 h-5 for inline, w-8 h-8 for widgets)."
+  },
+  "testing": {
+    "attributes": "All buttons, inputs, tabs, and critical text MUST have `data-testid` attributes (e.g., `data-testid=\"login-submit-button\"`)."
+  },
+  "instructions_to_main_agent": [
+    "Execute strict React/JS (.js/.jsx) with Tailwind CSS.",
+    "Use pure HTML/Tailwind for structural layouts and bento grids; heavily use Shadcn UI for complex interactives (Select, Table, Dialog, Calendar).",
+    "Do NOT use 'Inter' font for headings. Install and use 'Outfit' (headings) and 'Manrope' (body) via Google Fonts in index.css.",
+    "Strictly follow the Dark Mode palette. The Honda Red (#E4002B) is the primary kinetic trigger. Do NOT overuse it; let the deep black background dominate.",
+    "Implement the 'Subscription Expired' screen as a full-screen blocking UI. No navigation should be possible if the user is expired.",
+    "For the Pix QR on the expired screen, construct a stylized placeholder square (e.g., white box with padding and a Lucide QrCode icon) inside a glassmorphic frame.",
+    "Ensure the sidebar is fully responsive (collapsible hamburger menu on mobile, fixed width on desktop).",
+    "Include the exact footer text requested by the user: 'Sistema desenvolvido para facilitar seu negócio' and 'Desenvolvido por Mateus Oliveira'."
+  ]
+}
